@@ -52,16 +52,3 @@ password-strength-checker/
 ├── README.md
 └── assets/
 ```
-
-## How to Run Locally
-
-1. Clone or download this repository.
-2. Open the `password-strength-checker` folder.
-3. Double-click `index.html` (or open it with any browser).
-
-No build tools or installations are required.
-
-## Notes
-
-- This is a frontend-only project.
-- No backend, authentication, database, or external API is used.
