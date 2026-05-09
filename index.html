@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Strength Checker</title>
+    <meta
+      name="description"
+      content="A modern password strength checker with live scoring and checklist validation."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background-grid" aria-hidden="true"></div>
+    <main class="app">
+      <section class="card" aria-labelledby="page-title">
+        <p class="eyebrow">Security Utility</p>
+        <h1 id="page-title">Password Strength Checker</h1>
+        <p class="subtitle">
+          Type your password to get instant strength feedback and requirement
+          validation.
+        </p>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input
+            id="password"
+            name="password"
+            type="text"
+            placeholder="Enter your password"
+            autocomplete="off"
+            spellcheck="false"
+          />
+        </div>
+
+        <section class="strength-panel" aria-live="polite">
+          <div class="strength-header">
+            <span>Strength</span>
+            <span id="strength-text" class="strength-text weak">Weak</span>
+          </div>
+          <div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="meter-fill" class="meter-fill weak"></div>
+          </div>
+        </section>
+
+        <section class="checklist-panel">
+          <h2>Password Requirements</h2>
+          <ul class="checklist">
+            <li id="check-length" class="check-item">
+              <span class="icon" aria-hidden="true"></span>
+              Minimum 8 characters
+            </li>
+            <li id="check-uppercase" class="check-item">
+              <span class="icon" aria-hidden="true"></span>
+              At least one uppercase letter
+            </li>
+            <li id="check-lowercase" class="check-item">
+              <span class="icon" aria-hidden="true"></span>
+              At least one lowercase letter
+            </li>
+            <li id="check-number" class="check-item">
+              <span class="icon" aria-hidden="true"></span>
+              At least one number
+            </li>
+            <li id="check-special" class="check-item">
+              <span class="icon" aria-hidden="true"></span>
+              At least one special character
+            </li>
+          </ul>
+        </section>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
